@@ -197,6 +197,10 @@
     padding-block: var(--x1coritq);
   }
 
+  .xnjsko4 {
+    padding-inline: 0;
+  }
+
   .xp6y902 {
     padding-inline: 12px;
   }
@@ -944,6 +948,10 @@
     height: 100%;
   }
 
+  .xtdtrs8 {
+    height: 100dvh;
+  }
+
   .xn3w4p2 {
     height: 44px;
   }
@@ -978,6 +986,10 @@
 
   .xammhtw {
     max-width: clamp(320px,calc(100dvh - var(--x1coritq) - var(--x1coritq) - var(--x3r5q0e) - var(--x3r5q0e) - var(--intro-height, 154px) - 80px + 36px + 8px),960px);
+  }
+
+  .xs4rj09 {
+    min-height: calc(242px + 80px + var(--x3r5q0e));
   }
 
   .x1n68gaq {
