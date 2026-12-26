@@ -1,1 +1,0 @@
-import{a as e,i as t,n,r,t as i}from"./app-BGBFgKSU.js";var a=e(t(),1),o=r(),s=n(),c=null,l=document.getElementById(`root`);if(!l)throw Error(`index.html is missing <div id="root">`);(0,o.createRoot)(l).render((0,s.jsxs)(a.StrictMode,{children:[(0,s.jsx)(i,{}),c]}));
